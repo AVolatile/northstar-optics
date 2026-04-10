@@ -1,0 +1,22 @@
+<footer class="border-top border-dashed mt-6">
+  <div class="px-4 px-lg-6 py-4">
+    <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-2">
+      <p class="mb-0 small text-secondary">Designed &amp; developed by Volatile | Solutions</p>
+      <div class="d-flex flex-wrap align-items-center gap-3 small">
+        <a href="https://www.volatile-solutions.netlify.app" target="_blank" rel="noopener noreferrer"
+          class="text-inherit">Volatile | Solutions</a>
+        <a href="https://www.linkedin.com/in/anthony-volatile" target="_blank" rel="noopener noreferrer"
+          class="text-inherit">LinkedIn</a>
+        <a href="https://github.com/AVolatile" target="_blank" rel="noopener noreferrer"
+          class="text-inherit">GitHub</a>
+        <span class="text-secondary">© <span class="footer-current-year">2026</span> Volatile | Solutions. All
+          rights reserved.</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    document.querySelectorAll('.footer-current-year').forEach(function (node) {
+      node.textContent = new Date().getFullYear();
+    });
+  </script>
+</footer>
